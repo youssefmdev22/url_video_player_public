@@ -6,20 +6,6 @@ A powerful and feature-rich Flutter video player application that handles video 
 
 URL Video Player is a modern Flutter application designed to provide seamless video playback experiences. The app allows users to open video URLs directly through deep links, manage their viewing history, and enjoy a rich set of playback features with an intuitive interface. Built with clean architecture principles and dependency injection, the app ensures maintainability and scalability.
 
-# 📸 Screenshots
-
-| Disclaimer                                                             | Home                                                               | History                                                             |
-|------------------------------------------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------------------|
-| <img src="screenshots/disclaimer_1.png" alt="Disclaimer" width="200"/> | <img src="screenshots/player_1.png" alt="Disclaimer" width="200"/> | <img src="screenshots/history_1.png" alt="Disclaimer" width="200"/> |
-
-| Delete Feature                                                      | Language Feature                                                             | Privacy Policy                                                             |
-|---------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| <img src="screenshots/history_2.png" alt="Disclaimer" width="200"/> | <img src="screenshots/language_feature_1.gif" alt="Disclaimer" width="200"/> | <img src="screenshots/privacy_policy_1.png" alt="Disclaimer" width="200"/> |
-
-| Player                                                             |
-|--------------------------------------------------------------------|
-| <img src="screenshots/player_2.png" alt="Disclaimer" width="655"/> |
-
 # 🛠️ Tech Stack
 
 **Core Framework**
@@ -210,6 +196,20 @@ flutter run
 ```
 flutter build apk --release
 ```
+
+# 📸 Screenshots
+
+| Disclaimer                                                             | Home                                                               | History                                                             |
+|------------------------------------------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------------------|
+| <img src="screenshots/disclaimer_1.png" alt="Disclaimer" width="200"/> | <img src="screenshots/player_1.png" alt="Disclaimer" width="200"/> | <img src="screenshots/history_1.png" alt="Disclaimer" width="200"/> |
+
+| Delete Feature                                                      | Language Feature                                                             | Privacy Policy                                                             |
+|---------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|
+| <img src="screenshots/history_2.png" alt="Disclaimer" width="200"/> | <img src="screenshots/language_feature_1.gif" alt="Disclaimer" width="200"/> | <img src="screenshots/privacy_policy_1.png" alt="Disclaimer" width="200"/> |
+
+| Player                                                             |
+|--------------------------------------------------------------------|
+| <img src="screenshots/player_2.png" alt="Disclaimer" width="655"/> |
 
 # 🔗 Social Links
 
